@@ -6,12 +6,16 @@
 - Pre-fetch API data
 - Connect to services
 Example:
-```export default function useFoodHook(hungry) {
+```
+export default function useFoodHook(hungry) {
   let food = 'cookies';
   return hungry ? food : null;
-}```
-```import useFeedme from 'use-food-hook.js';
+}
+```
+```
+import useFeedme from 'use-food-hook.js';
 function myComponent() {
   const food = useFeedMe(true);
   return <div>{food}</div>
-}```
+}
+```
