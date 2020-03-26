@@ -39,7 +39,7 @@ at the app level
 - At the lower levels any component can "opt-in" and become a "consumer" and receive `this.state` from context
 - In a class style component, you can attach to context in 2 ways:
    - Wrap your component with and use a function to "get" the context object itself, which is `this.state` from the provider component
-   ```
+```
 <SettingsContext.Consumer>
   {context => {
     console.log(context);
@@ -53,9 +53,9 @@ at the app level
   );
   }}
 </SettingsContext.Consumer>
-   ```
+```
 - Statically declare a connection to the context provider and then use `this.context to connect to the state from the context provider
-   ```
+```
 import {SettingsContext} from '../settings/context.js';
 
 class MyComponent extends React.Component {
@@ -74,7 +74,7 @@ class MyComponent extends React.Component {
   )
 
 }
-   ```
+```
 - In a functional component, you can use the `useContext()` hook to tap right in
 - Returns and provides access to whatever your context provider exports
 - In this example, our context provider gives us a `title` property and a `changeTitleTo()` method that we can call. This is much easier than referencing the context variable inline as you normally would.
