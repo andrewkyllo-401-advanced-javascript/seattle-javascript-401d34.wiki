@@ -6,7 +6,8 @@
 ### Redux Store
 - The store is where your application state is stored.
 - Reducers hold and manage state
-```let initialState = { customerId: null, items: [] };
+```
+let initialState = { customerId: null, items: [] };
 
 const myReducer = (state = initialState, action) => {
   let { type, payload } = action;
@@ -24,7 +25,8 @@ const myReducer = (state = initialState, action) => {
     default:
       return state;
   }
-};```
+};
+```
 
 - An action creator function as shown below always returns an action object with the action type to perform and the data to perform it with.
 - When your component wants to modify state, it dispatches an action and sends whatever payload it needs to the reducer
